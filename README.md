@@ -64,7 +64,7 @@ This environment was built to:
 If you want this environment style for your game or cinematic work, feel free to reach out:
 
 **Email:** cloudxgudboy@gmail.com  
-**Location:** Gurgaon, India
+**Location:** Jaipur, India
 
 ---
 
